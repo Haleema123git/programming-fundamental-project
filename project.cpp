@@ -4,7 +4,7 @@ using namespace std;
 
 // Product arrays
 int productID[100] = {1, 2, 3};
-string productName[100] = {"Pen", "Book", "Bag"};
+string productName[100] = {"soap", "shampoo", "perfume"};
 int productQty[100] = {50, 30, 20};
 float productPrice[100] = {10, 100, 500};
 
